@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Enemy
   - Background
+  - Animals
   layers:
   - Default
   - TransparentFX
@@ -42,6 +43,15 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: tiles
+    uniqueID: 1533471869
+    locked: 0
+  - name: Background
+    uniqueID: 3038074193
+    locked: 0
+  - name: Animals
+    uniqueID: 2601564227
     locked: 0
   m_RenderingLayers:
   - Default
