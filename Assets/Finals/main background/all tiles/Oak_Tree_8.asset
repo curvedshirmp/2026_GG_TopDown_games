@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 13312, guid: 0000000000000000e000000000000000, type: 0}
   m_Name: Oak_Tree_8
   m_EditorClassIdentifier: UnityEngine.dll::UnityEngine.Tilemaps.Tile
-  m_Sprite: {fileID: 1998839549, guid: 5a693341d716de448a01f3db4b9b0e73, type: 3}
+  m_Sprite: {fileID: 1444863980, guid: 1ef701f540bb83642b522295ec30898e, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Transform:
     e00: 1
