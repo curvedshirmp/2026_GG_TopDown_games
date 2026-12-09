@@ -1,16 +1,7 @@
-using UnityEngine;
-
-public class BattleAction : MonoBehaviour
+using UnityEngine.Events;
+[System.Serializable]
+public class BattleAction
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+    public string text;
+    public UnityEvent onSelect;
 }
