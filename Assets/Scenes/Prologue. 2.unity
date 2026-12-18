@@ -159,8 +159,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Time to pay the taxes my guy.... its been a month
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
-  m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
+  m_sharedMaterial: {fileID: -595948514133464286, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -398,8 +398,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Landlord
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
-  m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
+  m_sharedMaterial: {fileID: -595948514133464286, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -825,18 +825,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Cutscene
   lines:
-  - speaker: Caleb
-    text: Ah... today seems to be very calm.
+  - speaker: "\uCF00\uC77C\uB7FD."
+    text: "\uBB34\uC2A8 \uC77C\uC774\uC57C? \uBC29\uAE08 \uADF8 \uC18C\uB9AC\uB294
+      \uBB50\uC600\uC9C0??"
     portrait: {fileID: 0}
-  - speaker: Caleb
-    text: But this sense of calmness is making me feel like something bad its about
-      to happend very soon
+  - speaker: "\uCF00\uC77C\uB7FD."
+    text: "?! \uBB50\uC57C... \uB300\uCCB4 \uC5B4\uB5BB\uAC8C \uC774\uB7F0 \uC77C\uC774
+      \uC77C\uC5B4\uB09C \uAC70\uC57C?!"
     portrait: {fileID: 0}
-  - speaker: 
+  - speaker: "\uCF00\uC77C\uB7FD."
     text: ....
     portrait: {fileID: 0}
-  - speaker: Caleb
-    text: Lets just hope is not that BAD. I hope.
+  - speaker: "\uCF00\uC77C\uB7FD."
+    text: "\uD558\uC544... \uC77C\uB2E8 \uBB34\uC2A8 \uC77C\uC778\uC9C0 \uC870\uC0AC\uD574
+      \uBD10\uC57C\uACA0\uC5B4..."
     portrait: {fileID: 0}
   picture: {fileID: 198965735}
   nameText: {fileID: 274829825}
@@ -1096,7 +1098,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -4668831134376360988, guid: bc4792d4b0e95a64bbaca78e9bf251f2, type: 3}
+  m_Sprite: {fileID: 5314559977083584351, guid: e097f99a837a2a34a9db66f1f2817bcc, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1

@@ -159,8 +159,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Time to pay the taxes my guy.... its been a month
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
-  m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
+  m_sharedMaterial: {fileID: -595948514133464286, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -398,8 +398,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Landlord
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
-  m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
+  m_sharedMaterial: {fileID: -595948514133464286, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -825,18 +825,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Cutscene
   lines:
-  - speaker: Caleb
-    text: Ah... today seems to be very calm.
+  - speaker: "\uCF00\uC77C\uB7FD."
+    text: "\uC544... \uC624\uB298\uC740 \uC660\uC9C0 \uC720\uB09C\uD788 \uC870\uC6A9\uD558\uB124."
     portrait: {fileID: 0}
-  - speaker: Caleb
-    text: But this sense of calmness is making me feel like something bad its about
-      to happend very soon
+  - speaker: "\uCF00\uC77C\uB7FD."
+    text: "\uD558\uC9C0\uB9CC \uC774\uB807\uAC8C \uD3C9\uC628\uD558\uB2C8\uAE4C \uC624\uD788\uB824
+      \uBB54\uAC00 \uC548 \uC88B\uC740 \uC77C\uC774 \uACE7 \uC77C\uC5B4\uB0A0 \uAC83\uB9CC
+      \uAC19\uC740 \uAE30\uBD84\uC774 \uB4E4\uC5B4..."
     portrait: {fileID: 0}
   - speaker: 
     text: ....
     portrait: {fileID: 0}
-  - speaker: Caleb
-    text: Lets just hope is not that BAD. I hope.
+  - speaker: "\uCF00\uC77C\uB7FD."
+    text: "\uC544\uBB34 \uC77C\uB3C4 \uC77C\uC5B4\uB098\uC9C0 \uC54A\uC744 \uAC70\uC57C...
+      \uADF8\uB807\uC9C0...?"
     portrait: {fileID: 0}
   picture: {fileID: 198965735}
   nameText: {fileID: 274829825}

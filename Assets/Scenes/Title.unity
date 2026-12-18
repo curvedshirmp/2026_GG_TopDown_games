@@ -390,8 +390,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Valedictus
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
-  m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
+  m_sharedMaterial: {fileID: -595948514133464286, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -631,24 +631,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 61c6997f05de5724a8b579b4eb9d274a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Cutscene
-  lines:
-  - speaker: Caleb
-    text: Ah... today seems to be very calm.
-    portrait: {fileID: 0}
-  - speaker: Caleb
-    text: But this sense of calmness is making me feel like something bad its about
-      to happend very soon
-    portrait: {fileID: 0}
-  - speaker: 
-    text: ....
-    portrait: {fileID: 0}
-  - speaker: Caleb
-    text: Lets just hope is not that BAD. I hope.
-    portrait: {fileID: 0}
+  lines: []
   picture: {fileID: 198965735}
   nameText: {fileID: 0}
   bodyText: {fileID: 0}
-  nextScene: Main Stage
+  nextScene: Prologue.
 --- !u!1 &1281515654
 GameObject:
   m_ObjectHideFlags: 0
@@ -920,8 +907,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Start
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
-  m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
+  m_sharedMaterial: {fileID: -595948514133464286, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

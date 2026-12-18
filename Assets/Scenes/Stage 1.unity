@@ -265,7 +265,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: Slime
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -332,7 +332,7 @@ MonoBehaviour:
   m_margin: {x: -652.8187, y: -1.5630035, z: -651.9614, w: -181.84807}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!1 &212903754
@@ -1365,8 +1365,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\uBAA9\uC228 3"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
-  m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
+  m_sharedMaterial: {fileID: -595948514133464286, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1477,19 +1477,26 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   lines:
   - speaker: "\uCF00\uC77C\uB7FD"
-    text: One... Two... Three... Four... But somehow there is one chicken missing
+    text: "\uD558\uB098... \uB458... \uC14B... \uB137... \uADF8\uB7F0\uB370 \uC5B4\uC9F8\uC11C\uC778\uC9C0
+      \uB2ED \uD55C \uB9C8\uB9AC\uAC00 \uC5C6\uC5B4..."
     portrait: {fileID: 5314559977083584351, guid: e097f99a837a2a34a9db66f1f2817bcc, type: 3}
   - speaker: "\uCF00\uC77C\uB7FD"
-    text: Weird, thought there was five... Julie is here, and Corn is there...
+    text: "\uC774\uC0C1\uD558\uB124, \uBD84\uBA85 \uB2E4\uC12F \uB9C8\uB9AC\uC600\uB358
+      \uAC83 \uAC19\uC740\uB370... \uC904\uB9AC\uB294 \uC5EC\uAE30 \uC788\uACE0,
+      \uCF58\uB3C4 \uC800\uAE30 \uC788\uB294\uB370..."
     portrait: {fileID: -8147072367469670851, guid: e097f99a837a2a34a9db66f1f2817bcc, type: 3}
   - speaker: "\uCF00\uC77C\uB7FD"
-    text: Oh no... Pandora is missing?! Oh the owner will be so mad....
+    text: "\uC124\uB9C8... \uD310\uB3C4\uB77C\uAC00 \uC5C6\uC5B4\uC9C4 \uAC70\uC57C?!
+      \uC544... \uC8FC\uC778\uC544\uC800\uC528\uAC00 \uC5C4\uCCAD \uD654\uB0B4\uC2E4
+      \uD150\uB370...."
     portrait: {fileID: -4668831134376360988, guid: bc4792d4b0e95a64bbaca78e9bf251f2, type: 3}
   - speaker: "\uCF00\uC77C\uB7FD"
-    text: What should i do....
+    text: "\uC5B4\uB5A1\uD558\uC9C0...."
     portrait: {fileID: 5314559977083584351, guid: e097f99a837a2a34a9db66f1f2817bcc, type: 3}
-  choice1: I need to go and find her!
-  choice2: Gotta bring his chicken back...
+  choice1: "\uC5D0\uC774, \uADF8\uB0E5 \uB2ED \uD55C \uB9C8\uB9AC\uC796\uC544. \uBBFF\uC5B4
+    \uBD10, \uC54C\uC544\uC11C \uB3CC\uC544\uC62C\uC9C0\uB3C4 \uBAA8\uB974\uC9C0"
+  choice2: "\uADF8 \uC0AC\uB78C\uC758 \uB2ED\uC744 \uAF2D \uB370\uB824\uC640\uC57C
+    \uD574..."
   onChoice1:
     m_PersistentCalls:
       m_Calls:
@@ -6231,8 +6238,8 @@ Camera:
   m_GameObject: {fileID: 519420028}
   m_Enabled: 1
   serializedVersion: 2
-  m_ClearFlags: 4
-  m_BackGroundColor: {r: 0.31764707, g: 0.31764707, b: 0.31764707, a: 0}
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0.19607845, g: 0.47058827, b: 0.003921569, a: 0}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
@@ -8054,7 +8061,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: Game Over.
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -8121,7 +8128,7 @@ MonoBehaviour:
   m_margin: {x: -859.2217, y: -272.38208, z: -853.1572, w: 20.29364}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &603902991
@@ -8206,7 +8213,7 @@ SpriteRenderer:
   m_Size: {x: 1, y: 1}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 0
+  m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
 --- !u!4 &611428811
 Transform:
@@ -8254,10 +8261,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Talk
   lines:
   - speaker: 
-    text: 'We can deal with the fence later, for now finding all the pets is my priority. '
+    text: "\uADF8 \uB2ED\uC740 \uB098\uC911\uC5D0 \uCC3E\uC544\uB3C4 \uB418\uACA0\uC9C0... "
     portrait: {fileID: -8147072367469670851, guid: e097f99a837a2a34a9db66f1f2817bcc, type: 3}
   - speaker: 
-    text: Pandora, hold on tight... im comming there
+    text: "\uC544\uCE68 9\uC2DC\uBD80\uD130 \uBB58 \uD558\uB290\uB2C8 \uC774\uAC8C
+      \uD6E8\uC52C \uB0AB\uC9C0."
     portrait: {fileID: 5314559977083584351, guid: e097f99a837a2a34a9db66f1f2817bcc, type: 3}
   choice1: 
   choice2: 
@@ -49872,7 +49880,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: Time to pay the taxes my guy.... its been a month
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -49939,7 +49947,7 @@ MonoBehaviour:
   m_margin: {x: 10.608276, y: -17.891724, z: 8.065918, w: 18.68666}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &827232859
@@ -50341,7 +50349,7 @@ SpriteRenderer:
   m_Size: {x: 1, y: 1}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 0
+  m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
 --- !u!1 &1101045826
 GameObject:
@@ -50593,7 +50601,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: Slime
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -50660,7 +50668,7 @@ MonoBehaviour:
   m_margin: {x: 5.579834, y: 1.0379639, z: -1.9619141, w: 1.2628479}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!1 &1208297998
@@ -154724,13 +154732,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   lines:
   - speaker: "\uCF00\uC77C\uB7FD"
-    text: How did this even happen?
+    text: "\uB300\uCCB4 \uC5B4\uB5BB\uAC8C \uC774\uB7F0 \uC77C\uC774 \uC77C\uC5B4\uB09C
+      \uAC70\uC9C0?"
     portrait: {fileID: 0}
   - speaker: "\uCF00\uC77C\uB7FD"
-    text: Well... should had seen that coming
+    text: "\uD558\uC544... \uBB50, \uC774\uB807\uAC8C \uB420 \uC904 \uC54C\uC558\uC5B4\uC57C
+      \uD588\uB098... \uC560\uCD08\uC5D0 \uC6B8\uD0C0\uB9AC\uAC00 \uAF64 \uD5C8\uC220\uD588\uC73C\uB2C8\uAE4C..."
     portrait: {fileID: 0}
   - speaker: "\uCF00\uC77C\uB7FD"
-    text: Hold on let me at leat check if everyone is here....
+    text: "\uC7A0\uAE50, \uC77C\uB2E8 \uBAA8\uB450 \uC5EC\uAE30 \uC788\uB294\uC9C0
+      \uD655\uC778\uD574 \uBD10\uC57C\uACA0\uC5B4...."
     portrait: {fileID: 0}
   choice1: 
   choice2: 
@@ -194517,7 +194528,7 @@ SpriteRenderer:
   m_Size: {x: 1, y: 1}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 0
+  m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
 --- !u!4 &1467164337
 Transform:
@@ -194593,7 +194604,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: 2. nah
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -194683,7 +194694,6 @@ GameObject:
   - component: {fileID: 1536128447}
   - component: {fileID: 1536128446}
   - component: {fileID: 1536128445}
-  - component: {fileID: 1536128444}
   m_Layer: 0
   m_Name: Interactive object
   m_TagString: Untagged
@@ -194691,77 +194701,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1536128444
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1536128443}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 584373c010de9144490f2b8e31a455ff, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  lines:
-  - speaker: Caleb
-    text: One... Two... Three... Four... But somehow there is one chicken missing
-    portrait: {fileID: -4668831134376360988, guid: bc4792d4b0e95a64bbaca78e9bf251f2, type: 3}
-  - speaker: Caleb
-    text: Weird, thought there was five... Julie is here, and Corn is there...
-    portrait: {fileID: -4668831134376360988, guid: bc4792d4b0e95a64bbaca78e9bf251f2, type: 3}
-  - speaker: Caleb
-    text: Oh no... Pandora is missing?! Oh the owner will be so mad....
-    portrait: {fileID: -4668831134376360988, guid: bc4792d4b0e95a64bbaca78e9bf251f2, type: 3}
-  - speaker: Caleb
-    text: What should i do....
-    portrait: {fileID: -6898855894331220290, guid: bc4792d4b0e95a64bbaca78e9bf251f2, type: 3}
-  choice1: I need to go and find her!
-  choice2: Gotta bring his chicken back...
-  onChoice1:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1578418823}
-        m_TargetAssemblyTypeName: Talk, Assembly-CSharp
-        m_MethodName: Say
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1578418823}
-        m_TargetAssemblyTypeName: Talk, Assembly-CSharp
-        m_MethodName: Say
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  onChoice2:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1915396334}
-        m_TargetAssemblyTypeName: Talk, Assembly-CSharp
-        m_MethodName: Say
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  prompt: {fileID: 611428809}
-  dialogueBox: {fileID: 1811154448}
 --- !u!58 &1536128445
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -195099,7 +195038,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: Slime
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -195166,7 +195105,7 @@ MonoBehaviour:
   m_margin: {x: 5.579834, y: 1.0379639, z: -1.9619141, w: 1.2628479}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1578096218
@@ -195316,7 +195255,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: Landlord
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -195383,7 +195322,7 @@ MonoBehaviour:
   m_margin: {x: 73.15518, y: -104.018936, z: 164.76108, w: 81.610306}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1632319742
@@ -195425,7 +195364,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Talk
   lines:
   - speaker: 
-    text: '? The feathers... Don''t tell me Pandora whent THAT way?'
+    text: "\uAE43\uD138\uC774\uC796\uC544... \uC124\uB9C8 \uD310\uB3C4\uB77C\uAC00
+      \uC800\uCABD\uC73C\uB85C \uAC04 \uAC74 \uC544\uB2C8\uACA0\uC9C0?"
     portrait: {fileID: -8147072367469670851, guid: e097f99a837a2a34a9db66f1f2817bcc, type: 3}
   choice1: 
   choice2: 
@@ -196368,7 +196308,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: 1. yea
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -196766,7 +196706,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: Slime
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -196833,7 +196773,7 @@ MonoBehaviour:
   m_margin: {x: 5.579834, y: 1.0379639, z: -1.9619141, w: 1.2628479}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1785395802
@@ -233369,7 +233309,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\uB2E4\uC2DC \uC2DC\uC791"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -233436,7 +233376,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &2005765283
@@ -236278,8 +236218,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\uC544\uC774\uD15C 0 "
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
-  m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
+  m_sharedMaterial: {fileID: -595948514133464286, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

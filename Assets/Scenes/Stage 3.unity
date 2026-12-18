@@ -415,7 +415,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: Slime
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -482,7 +482,7 @@ MonoBehaviour:
   m_margin: {x: -652.8187, y: -1.5630035, z: -651.9614, w: -181.84807}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!1 &212903754
@@ -1040,8 +1040,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\uBAA9\uC228 3"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
-  m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
+  m_sharedMaterial: {fileID: -595948514133464286, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -3005,7 +3005,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: Game Over.
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -3072,7 +3072,7 @@ MonoBehaviour:
   m_margin: {x: -859.2217, y: -272.38208, z: -853.1572, w: 20.29364}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &603902991
@@ -3157,7 +3157,7 @@ SpriteRenderer:
   m_Size: {x: 1, y: 1}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 0
+  m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
 --- !u!4 &611428811
 Transform:
@@ -5918,7 +5918,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: Slime
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -5985,7 +5985,7 @@ MonoBehaviour:
   m_margin: {x: 12.21936, y: 2.9127808, z: 0.3852539, w: -3.293213}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!1 &733473179
@@ -51561,7 +51561,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: Time to pay the taxes my guy.... its been a month
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -51628,7 +51628,7 @@ MonoBehaviour:
   m_margin: {x: 10.608276, y: -17.891724, z: 8.065918, w: 18.68666}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &827232859
@@ -51955,7 +51955,7 @@ SpriteRenderer:
   m_Size: {x: 1, y: 1}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 0
+  m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
 --- !u!1 &1101045826
 GameObject:
@@ -52729,7 +52729,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: Slime
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -52796,7 +52796,7 @@ MonoBehaviour:
   m_margin: {x: 5.579834, y: 1.0379639, z: -1.9619141, w: 1.2628479}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!1 &1208297998
@@ -74769,11 +74769,41 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
+  - first: {x: -1, y: 7, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 27
+      m_TileSpriteIndex: 27
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 0, y: 7, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 27
+      m_TileSpriteIndex: 27
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 1, y: 7, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 27
+      m_TileSpriteIndex: 27
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
   - first: {x: 2, y: 7, z: 0}
     second:
       serializedVersion: 2
-      m_TileIndex: 33
-      m_TileSpriteIndex: 31
+      m_TileIndex: 27
+      m_TileSpriteIndex: 27
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -77209,11 +77239,21 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
+  - first: {x: 8, y: 9, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 27
+      m_TileSpriteIndex: 27
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
   - first: {x: 9, y: 9, z: 0}
     second:
       serializedVersion: 2
-      m_TileIndex: 31
-      m_TileSpriteIndex: 30
+      m_TileIndex: 27
+      m_TileSpriteIndex: 27
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -78384,6 +78424,16 @@ Tilemap:
       serializedVersion: 2
       m_TileIndex: 30
       m_TileSpriteIndex: 29
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 8, y: 10, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 27
+      m_TileSpriteIndex: 27
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -99165,19 +99215,19 @@ Tilemap:
     m_Data: {fileID: 0}
   - m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
+  - m_RefCount: 7
+    m_Data: {fileID: 11400000, guid: c27e4d91e1b4f9643a487435072e3389, type: 2}
   - m_RefCount: 4
     m_Data: {fileID: 11400000, guid: 83869016224605b41a0f9a5eb27403af, type: 2}
   - m_RefCount: 5
     m_Data: {fileID: 11400000, guid: e07d3bf5e4de8df4180d304d9b077035, type: 2}
   - m_RefCount: 1515
     m_Data: {fileID: 11400000, guid: 2fe0c897a81efd6409f4fe7ed75904c1, type: 2}
-  - m_RefCount: 1514
+  - m_RefCount: 1513
     m_Data: {fileID: 11400000, guid: 5f05cec01fcb1074db87b0f730747286, type: 2}
   - m_RefCount: 9
     m_Data: {fileID: 11400000, guid: f001fcd8cb07ba346bad91a811d53dec, type: 2}
-  - m_RefCount: 1550
+  - m_RefCount: 1549
     m_Data: {fileID: 11400000, guid: 021887fbabda4644dbe6e9ce1b2b91fe, type: 2}
   m_TileSpriteArray:
   - m_RefCount: 0
@@ -99234,22 +99284,22 @@ Tilemap:
     m_Data: {fileID: -782616294, guid: 608ae08d4d5820a4b8217aba806a9cc4, type: 3}
   - m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
+  - m_RefCount: 7
+    m_Data: {fileID: 2061340814, guid: ca5fa6765d5b9e946aa8af0e241cf782, type: 3}
   - m_RefCount: 9
     m_Data: {fileID: 1379537086, guid: ca5fa6765d5b9e946aa8af0e241cf782, type: 3}
   - m_RefCount: 1515
     m_Data: {fileID: 2033562732, guid: ca5fa6765d5b9e946aa8af0e241cf782, type: 3}
-  - m_RefCount: 1514
+  - m_RefCount: 1513
     m_Data: {fileID: 774062630, guid: ca5fa6765d5b9e946aa8af0e241cf782, type: 3}
-  - m_RefCount: 1550
+  - m_RefCount: 1549
     m_Data: {fileID: 907579232, guid: ca5fa6765d5b9e946aa8af0e241cf782, type: 3}
   - m_RefCount: 4
     m_Data: {fileID: -1000295332, guid: ca5fa6765d5b9e946aa8af0e241cf782, type: 3}
   - m_RefCount: 5
     m_Data: {fileID: -1141840962, guid: ca5fa6765d5b9e946aa8af0e241cf782, type: 3}
   m_TileMatrixArray:
-  - m_RefCount: 4619
+  - m_RefCount: 4624
     m_Data:
       e00: 1
       e01: 0
@@ -99268,7 +99318,7 @@ Tilemap:
       e32: 0
       e33: 1
   m_TileColorArray:
-  - m_RefCount: 4619
+  - m_RefCount: 4624
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -99441,22 +99491,6 @@ CompositeCollider2D:
         Y: -110000000
       - X: 570000000
         Y: -110000000
-    - - X: 80000000
-        Y: 90000000
-      - X: 80000000
-        Y: 110000000
-      - X: 90000000
-        Y: 110000000
-      - X: 90000000
-        Y: 90000000
-    - - X: -10000000
-        Y: 70000000
-      - X: -10000000
-        Y: 80000000
-      - X: 20000000
-        Y: 80000000
-      - X: 20000000
-        Y: 70000000
   m_CompositePaths:
     m_Paths:
     - - {x: 56.99997, y: -11}
@@ -99465,14 +99499,6 @@ CompositeCollider2D:
       - {x: 57.99997, y: 28}
       - {x: -61, y: 27.999971}
       - {x: -60.99997, y: -11}
-    - - {x: 9, y: 9.00003}
-      - {x: 8, y: 9.00003}
-      - {x: 8.00003, y: 11}
-      - {x: 9, y: 10.99997}
-    - - {x: 2, y: 7.0000296}
-      - {x: -1, y: 7.0000296}
-      - {x: -0.9999706, y: 8}
-      - {x: 2, y: 7.9999704}
   m_VertexDistance: 0.0005
   m_OffsetDistance: 0.00005
   m_UseDelaunayMesh: 0
@@ -156318,14 +156344,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   lines:
   - speaker: "\uCF00\uC77C\uB7FD"
-    text: Is this....
+    text: "\uC774\uAC74...?"
     portrait: {fileID: 0}
   - speaker: "\uCF00\uC77C\uB7FD"
-    text: No way, thats my old home... Wait the entrance is open? i thought it was
-      sealed away for a long time?
+    text: "\uB9D0\uB3C4 \uC548 \uB3FC, \uC5EC\uAE34 \uB0B4 \uC61B\uB0A0 \uC9D1\uC774\uC796\uC544...
+      \uC7A0\uAE50, \uC785\uAD6C\uAC00 \uC5F4\uB824 \uC788\uB2E4\uACE0? \uC624\uB7AB\uB3D9\uC548
+      \uBD09\uC778\uB418\uC5B4 \uC788\uC5C8\uB358 \uC904 \uC54C\uC558\uB294\uB370?"
     portrait: {fileID: 0}
   - speaker: "\uCF00\uC77C\uB7FD"
-    text: Ah what are you thinking Caleb, concentrate! I must save Pandora first...
+    text: "\uC544, \uBB34\uC2A8 \uC0DD\uAC01\uC744 \uD558\uB294 \uAC70\uC57C, \uCF00\uC77C\uB7FD!
+      \uC815\uC2E0 \uCC28\uB824! \uC9C0\uAE08\uC740 \uD310\uB3C4\uB77C\uBD80\uD130
+      \uAD6C\uD574\uC57C \uD574!"
     portrait: {fileID: 0}
   choice1: 
   choice2: 
@@ -196037,7 +196066,7 @@ SpriteRenderer:
   m_Size: {x: 1, y: 1}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 0
+  m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
 --- !u!4 &1467164337
 Transform:
@@ -196113,7 +196142,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: 2. nah
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -196180,7 +196209,7 @@ MonoBehaviour:
   m_margin: {x: -1.7153931, y: 0.8512268, z: -99.65161, w: 1.4333038}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1495093727
@@ -196481,7 +196510,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: Slime
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -196548,7 +196577,7 @@ MonoBehaviour:
   m_margin: {x: 5.579834, y: 1.0379639, z: -1.9619141, w: 1.2628479}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1578096218
@@ -196698,7 +196727,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: Landlord
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -196765,7 +196794,7 @@ MonoBehaviour:
   m_margin: {x: 73.15518, y: -104.018936, z: 164.76108, w: 81.610306}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1632319742
@@ -198180,7 +198209,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: 1. yea
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -198247,7 +198276,7 @@ MonoBehaviour:
   m_margin: {x: -0.87542725, y: 0.45202637, z: -95.66516, w: -5.670578}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1695939584
@@ -198578,7 +198607,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: Slime
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -198645,7 +198674,7 @@ MonoBehaviour:
   m_margin: {x: 5.579834, y: 1.0379639, z: -1.9619141, w: 1.2628479}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1785395802
@@ -201109,8 +201138,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\uC5F4\uC1E0 0 "
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
-  m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
+  m_sharedMaterial: {fileID: -595948514133464286, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

@@ -159,8 +159,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Time to pay the taxes my guy.... its been a month
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
-  m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
+  m_sharedMaterial: {fileID: -595948514133464286, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -398,8 +398,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Landlord
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
-  m_sharedMaterial: {fileID: 8003719250343309029, guid: e3df0214c4c94c04c8a240d62afea577, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
+  m_sharedMaterial: {fileID: -595948514133464286, guid: 9b0809c298eaa4c4a83cdb703acc2db3, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -826,14 +826,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Cutscene
   lines:
   - speaker: 
-    text: So in the end... Pandora is in the better place.
+    text: "\uACB0\uAD6D... \uD310\uB3C4\uB77C\uB294 \uC774\uC81C \uB354 \uC88B\uC740
+      \uACF3\uC5D0 \uC788\uACA0\uC9C0."
     portrait: {fileID: 0}
   - speaker: 
-    text: But then, how can i explain this to the house owner?
+    text: "\uD558\uC9C0\uB9CC... \uC774\uAC78 \uC9D1\uC8FC\uC778\uC5D0\uAC8C \uC5B4\uB5BB\uAC8C
+      \uC124\uBA85\uD574\uC57C \uD558\uC9C0?"
     portrait: {fileID: 0}
   - speaker: 
-    text: might as well take the heaviest punishement if ir is for finding out very
-      late...
+    text: "\uB108\uBB34 \uB2A6\uAC8C \uC54C\uC544\uCC48 \uB300\uAC00\uB77C\uBA74...
+      \uCC28\uB77C\uB9AC \uAC00\uC7A5 \uBB34\uAC70\uC6B4 \uBC8C\uC774\uB77C\uB3C4
+      \uBC1B\uB294 \uAC8C \uB0AB\uACA0\uC9C0..."
     portrait: {fileID: 0}
   picture: {fileID: 198965735}
   nameText: {fileID: 274829825}
